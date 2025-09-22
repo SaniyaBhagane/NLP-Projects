@@ -1,0 +1,3 @@
+spacy
+PyMuPDF
+docx2txt
